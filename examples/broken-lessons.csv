@@ -1,0 +1,5 @@
+id,date_recorded,project,phase,category,type,what_happened,root_cause,impact,lesson,recommended_action,action_owner,action_due,status,where_applied
+LL-01,2026-06-01,,Delivery,Budget,Needs improvement,Supplier delivered late,,High,Plan better,,,,Open,
+LL-01,2026-13-40,Northgate Library self-checkout rollout,Execution,Technology,Went well,supplier delivered late,,Critical,Order long-lead equipment earlier and confirm the delivery slot in writing every week,,,2026-01-01,Applied,
+,2027-01-05,Northgate Library self-checkout rollout,Closure,Risk,Needs improvement,,No risk review was held after go-live,Medium,,Add a post-go-live risk review to the closure checklist,Sam Whitaker,2026-12-01,Not taken forward,
+LL-04,2026-11-01,Northgate Library self-checkout rollout,Monitoring,People,Needs improvement,Training was rushed into one afternoon and night staff missed it entirely,"Training was scheduled around the trainer's availability, not shift patterns",High,"Schedule training around every shift pattern and record attendance by shift, not by headcount",Re-run training for night staff and update the rota,Aisha Bello,2026-11-20,In progress,
